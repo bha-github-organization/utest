@@ -30,5 +30,9 @@
   {
     "url": "https://github.com/bha-github-organization/utest/.*",
     "error": "429"
+  },
+  {
+    "url": "https://github.com/customer-stories",
+    "error": "500"
   }
 ]
